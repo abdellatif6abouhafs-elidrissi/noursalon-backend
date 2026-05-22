@@ -1,0 +1,4 @@
+MONGODB_URL=mongodb+srv://abouhafs05:TON_Rajalove2001@@cluster0.vhmlghp.mongodb.net/noursalon?retryWrites=true&w=majority&appName=Cluster0
+DB_NAME=noursalon
+SECRET_KEY=noursalon-secret-key-2026-maroc-very-long-string
+ALLOWED_ORIGINS=["http://localhost:3000"]
