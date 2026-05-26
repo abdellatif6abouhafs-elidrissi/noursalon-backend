@@ -8,8 +8,8 @@ class Settings(BaseSettings):
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 10080
     APP_NAME: str = "NourSalon API"
-    DEBUG: bool = True
-    ALLOWED_ORIGINS: str = "http://localhost:3000"
+    DEBUG: bool = False
+    ALLOWED_ORIGINS: str = "http://localhost:3000,http://127.0.0.1:3000"
 
     class Config:
         env_file = ".env"

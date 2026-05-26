@@ -20,10 +20,12 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-# CORS — frontend dial Next.js
+# CORS configuration from settings
+origins = [o.strip() for o in settings.ALLOWED_ORIGINS.split(",")]
 app.add_middleware(
     CORSMiddleware,
-allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],    allow_methods=["*"],
+    allow_origins=origins,
+    allow_methods=["*"],
     allow_headers=["*"],
 )
 
